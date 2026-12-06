@@ -6,7 +6,7 @@ RUN apk add --no-cache libc6-compat openssl python3 make g++ cairo-dev pango-dev
 WORKDIR /app
 
 COPY package.json package-lock.json ./
-RUN npm ci
+RUN npm_config_disturl=https://nodejs.org/download/release npm ci
 
 # ============================================
 # Stage 2: Build the Next.js app
