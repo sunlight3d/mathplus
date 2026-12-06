@@ -12,12 +12,12 @@ import { ArrowRight, Star, Users, BookOpen, Trophy, PlayCircle } from "lucide-re
 export default function HomeClient({ settings }: { settings: Record<string, string> }) {
   const heroSlides = [
     {
-      title: "Tự hào TVNer",
+      title: "Tự hào MathPlus",
       heading: "Tỏa sáng với điểm 10 Toán tuyệt đối",
       bgImage: settings["HOME_BANNER_1"] || "/images/hero_slider_1.jpg",
     },
     {
-      title: "Vinh danh TVNer",
+      title: "Vinh danh học sinh MathPlus",
       heading: "Xuất sắc đạt 10 điểm Toán tốt nghiệp THPT",
       bgImage: settings["HOME_BANNER_2"] || "/images/hero_slider_2.jpg",
     },

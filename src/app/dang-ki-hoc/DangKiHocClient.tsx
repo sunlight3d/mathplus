@@ -309,9 +309,6 @@ export default function DangKiHocClient({ settings }: { settings: Record<string,
 
             {/* Tab Content */}
             <div className="bg-white p-8 md:p-12 rounded-3xl border border-gray-100 shadow-xl relative overflow-hidden">
-              {/* Decorative elements */}
-              <div className="absolute top-0 right-0 w-32 h-32 bg-[url('https://toan.vn/template/assets/images/nets-decor-1.png')] bg-contain bg-no-repeat opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
-              
               {activeTab === "direct" && (
                 <div className="animate-in fade-in zoom-in-95 duration-300">
                   <div className="flex items-center gap-4 mb-4">
@@ -320,36 +317,37 @@ export default function DangKiHocClient({ settings }: { settings: Record<string,
                     </div>
                     <h3 className="text-2xl font-bold text-gray-800">Hệ thống đào tạo Toán trực tiếp</h3>
                   </div>
-                  <p className="text-gray-600">
-                    Hệ thống các trung tâm giảng dạy môn Toán trực tiếp tại Hà Nội, trang bị cơ sở vật chất hiện đại, tạo môi trường học tập tốt nhất cho học sinh.
+                  <p className="text-gray-600 mb-6">
+                    Hệ thống trung tâm giảng dạy môn Toán trực tiếp tại Đống Đa, Hà Nội (101B Xã Đàn 2 &amp; 65 Hồ Đắc Di), trang bị cơ sở vật chất hiện đại, tạo môi trường học tập tốt nhất cho học sinh.
                   </p>
 
                   <div className="grid md:grid-cols-2 gap-8 lg:gap-12 bg-gray-50 p-8 rounded-2xl border border-gray-100">
                     <div className="space-y-6">
                       <div>
-                        <p className="text-gray-500 font-medium mb-1">Hotline tư vấn</p>
-                        <a href="tel:0902236836" className="text-2xl font-bold text-[#64B428] hover:text-[#2e5311] transition-colors">0902-236-836</a>
+                        <p className="text-gray-500 font-medium mb-1">Hotline tư vấn (Cơ sở 1 – Xã Đàn)</p>
+                        <a href="tel:0832645999" className="text-2xl font-bold text-[#64B428] hover:text-[#2e5311] transition-colors">0832.645.999</a>
                       </div>
                       <div>
-                        <p className="text-gray-500 font-medium mb-1">Điện thoại bàn</p>
-                        <a href="tel:02473018910" className="text-xl font-bold text-[#64B428] hover:text-[#2e5311] transition-colors">024-7301-8910</a>
+                        <p className="text-gray-500 font-medium mb-1">Hotline Thầy Dũng (Cơ sở 2 – Hồ Đắc Di)</p>
+                        <a href="tel:0977961189" className="text-xl font-bold text-[#64B428] hover:text-[#2e5311] transition-colors">0977.961.189</a>
                       </div>
                       <div>
                         <p className="text-gray-500 font-medium mb-1">Email liên hệ</p>
-                        <a href="mailto:cs@mathplus.edu.vn" className="text-lg font-bold text-gray-800 hover:text-[#FFB800] transition-colors">cs@mathplus.edu.vn</a>
+                        <a href="mailto:cskh@mathplus.vn" className="text-lg font-bold text-gray-800 hover:text-[#FFB800] transition-colors">cskh@mathplus.vn</a>
                       </div>
                     </div>
                     
-                    <div className="flex flex-col items-center justify-center bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                      <p className="text-gray-800 font-bold mb-4">Kết nối Zalo (Offline)</p>
-                      <div className="w-40 h-40 border border-gray-200 p-2 rounded-lg bg-white relative">
-                        <Image 
-                          src="https://toan.vn/wp-content/uploads/2023/02/toanvn-offline.jpg" 
-                          alt="Zalo QR Offline" 
-                          fill
-                          className="object-cover p-2"
-                        />
-                      </div>
+                    <div className="flex flex-col items-center justify-center bg-white p-6 rounded-xl border border-gray-100 shadow-sm text-center">
+                      <p className="text-gray-800 font-bold mb-2">Kết nối Zalo Tư vấn trực tiếp</p>
+                      <p className="text-sm text-gray-500 mb-4">Nhắn tin Zalo để xếp lịch kiểm tra năng lực miễn phí</p>
+                      <a
+                        href="https://zalo.me/0832645999"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0068FF] hover:bg-[#0054cc] text-white font-bold rounded-xl shadow-md transition-colors"
+                      >
+                        Chat Zalo: 0832.645.999
+                      </a>
                     </div>
                   </div>
 
@@ -358,7 +356,7 @@ export default function DangKiHocClient({ settings }: { settings: Record<string,
                       href="/lien-he" 
                       className="inline-flex items-center gap-2 px-8 py-3 border-2 border-[#2e5311] text-[#2e5311] hover:bg-[#2e5311] hover:text-white font-bold rounded-xl transition-colors"
                     >
-                      Xem Danh Sách Chi Nhánh <ChevronRight className="w-5 h-5" />
+                      Xem Danh Sách Cơ Sở &amp; Bản Đồ <ChevronRight className="w-5 h-5" />
                     </Link>
                   </div>
                 </div>
@@ -380,28 +378,29 @@ export default function DangKiHocClient({ settings }: { settings: Record<string,
                     <div className="space-y-6">
                       <div>
                         <p className="text-gray-500 font-medium mb-1">Hotline tư vấn Online</p>
-                        <a href="tel:0868230935" className="text-2xl font-bold text-[#FFB800] hover:text-[#e5a600] transition-colors">0868-230-935</a>
+                        <a href="tel:0832645999" className="text-2xl font-bold text-[#FFB800] hover:text-[#e5a600] transition-colors">0832.645.999</a>
                       </div>
                       <div>
                         <p className="text-gray-500 font-medium mb-1">Điện thoại hỗ trợ</p>
-                        <a href="tel:02473096568" className="text-xl font-bold text-[#FFB800] hover:text-[#e5a600] transition-colors">024-7309-6568</a>
+                        <a href="tel:0977961189" className="text-xl font-bold text-[#FFB800] hover:text-[#e5a600] transition-colors">0977.961.189</a>
                       </div>
                       <div>
-                        <p className="text-gray-500 font-medium mb-1">Email Online</p>
-                        <a href="mailto:online@mathplus.edu.vn" className="text-lg font-bold text-gray-800 hover:text-[#FFB800] transition-colors">online@mathplus.edu.vn</a>
+                        <p className="text-gray-500 font-medium mb-1">Email liên hệ</p>
+                        <a href="mailto:cskh@mathplus.vn" className="text-lg font-bold text-gray-800 hover:text-[#FFB800] transition-colors">cskh@mathplus.vn</a>
                       </div>
                     </div>
                     
-                    <div className="flex flex-col items-center justify-center bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                      <p className="text-gray-800 font-bold mb-4">Kết nối Zalo (Online)</p>
-                      <div className="w-40 h-40 border border-gray-200 p-2 rounded-lg bg-white relative">
-                        <Image 
-                          src="https://toan.vn/wp-content/uploads/2023/02/toanvn-online.jpg" 
-                          alt="Zalo QR Online" 
-                          fill
-                          className="object-cover p-2"
-                        />
-                      </div>
+                    <div className="flex flex-col items-center justify-center bg-white p-6 rounded-xl border border-gray-100 shadow-sm text-center">
+                      <p className="text-gray-800 font-bold mb-2">Kết nối Zalo Tư vấn Online</p>
+                      <p className="text-sm text-gray-500 mb-4">Hỗ trợ xếp lớp Online 1 kèm 1 hoặc theo nhóm nhỏ</p>
+                      <a
+                        href="https://zalo.me/0977961189"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0068FF] hover:bg-[#0054cc] text-white font-bold rounded-xl shadow-md transition-colors"
+                      >
+                        Chat Zalo: 0977.961.189
+                      </a>
                     </div>
                   </div>
 
@@ -410,7 +409,7 @@ export default function DangKiHocClient({ settings }: { settings: Record<string,
                       href="/lien-he" 
                       className="inline-flex items-center gap-2 px-8 py-3 border-2 border-[#FFB800] text-[#FFB800] hover:bg-[#FFB800] hover:text-white font-bold rounded-xl transition-colors"
                     >
-                      Đăng Ký Học Online <ChevronRight className="w-5 h-5" />
+                      Liên Hệ Đăng Ký Học Online <ChevronRight className="w-5 h-5" />
                     </Link>
                   </div>
                 </div>

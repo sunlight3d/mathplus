@@ -30,9 +30,9 @@ export default function FloatingContact() {
   return (
     <div className="fixed bottom-6 right-6 flex flex-col items-center gap-3 z-50">
       <Link
-        href="tel:0988888888"
+        href="tel:0832645999"
         className="w-14 h-14 bg-[#0084FF] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform"
-        title="Gọi điện thoại"
+        title="Gọi hotline 0832.645.999"
       >
         <Phone className="w-6 h-6 fill-current" />
       </Link>
